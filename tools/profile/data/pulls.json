@@ -1,5 +1,13 @@
 [
  {
+  "title": "[18.0][MIG] bc3_importer: Migration to 18.0",
+  "url": "https://github.com/OCA/vertical-construction/pull/47",
+  "repo": "OCA/vertical-construction",
+  "created": "2026-12-02",
+  "state": "open",
+  "merged": false
+ },
+ {
   "title": "[19.0][MIG] business_requirement_rice: Migration to 19.0",
   "url": "https://github.com/OCA/business-requirement/pull/414",
   "repo": "OCA/business-requirement",
@@ -36,8 +44,8 @@
   "url": "https://github.com/OCA/business-requirement/pull/410",
   "repo": "OCA/business-requirement",
   "created": "2026-11-12",
-  "state": "open",
-  "merged": false
+  "state": "closed",
+  "merged": true
  },
  {
   "title": "[18.0][FIX] barcode_stock: round computed quantities",
