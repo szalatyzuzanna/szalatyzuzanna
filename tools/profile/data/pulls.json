@@ -4,8 +4,8 @@
   "url": "https://github.com/OCA/vertical-construction/pull/47",
   "repo": "OCA/vertical-construction",
   "created": "2026-12-02",
-  "state": "open",
-  "merged": false
+  "state": "closed",
+  "merged": true
  },
  {
   "title": "[19.0][MIG] business_requirement_rice: Migration to 19.0",
