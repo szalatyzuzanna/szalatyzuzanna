@@ -12,8 +12,8 @@
   "url": "https://github.com/OCA/business-requirement/pull/414",
   "repo": "OCA/business-requirement",
   "created": "2026-11-16",
-  "state": "open",
-  "merged": false
+  "state": "closed",
+  "merged": true
  },
  {
   "title": "[19.0][MIG] business_requirement_crm: Migration to 19.0",
