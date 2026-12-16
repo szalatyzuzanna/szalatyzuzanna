@@ -1,5 +1,21 @@
 [
  {
+  "title": "[19.0][MIG] business_requirement_sale: Migration to 19.0",
+  "url": "https://github.com/OCA/business-requirement/pull/418",
+  "repo": "OCA/business-requirement",
+  "created": "2026-12-15",
+  "state": "open",
+  "merged": false
+ },
+ {
+  "title": "[18.0][FIX] business_requirement_deliverable: total currency, lists, form and portal",
+  "url": "https://github.com/OCA/business-requirement/pull/417",
+  "repo": "OCA/business-requirement",
+  "created": "2026-12-15",
+  "state": "open",
+  "merged": false
+ },
+ {
   "title": "[18.0][MIG] bc3_importer: Migration to 18.0",
   "url": "https://github.com/OCA/vertical-construction/pull/47",
   "repo": "OCA/vertical-construction",
