@@ -92,8 +92,8 @@
   "url": "https://github.com/OCA/project/pull/1883",
   "repo": "OCA/project",
   "created": "2026-11-10",
-  "state": "open",
-  "merged": false
+  "state": "closed",
+  "merged": true
  },
  {
   "title": "[18.0][FIX] barcode_stock: keep the locations of the line picked",
