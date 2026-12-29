@@ -4,7 +4,7 @@
 
 <p align="center">
 <!-- forest:start -->
-<img src="./assets/forest.svg" width="100%" alt="Contribution forest: an isometric strip through the four seasons with one tree per active day of the last year. 1,447 contributions, 176 trees, the tallest on Sep 18 with 175.">
+<img src="./assets/forest.svg" width="100%" alt="Contribution forest: an isometric strip through the four seasons with one tree per active day of the last year. 1,450 contributions, 177 trees, the tallest on Sep 18 with 175.">
 <!-- forest:end -->
 </p>
 
@@ -26,12 +26,12 @@ I've been building on Odoo since version 12 and now ship on 18 and 19 at [@Binhe
 ## Latest pull requests
 
 <!-- pulls:start -->
+- 🟢 [**barcode_stock**: drop a write Odoo refuses instead of retrying it](https://github.com/OCA/barcode-interface/pull/46) <sub>OCA/barcode-interface · 18.0 · FIX · Dec 28</sub>
 - 🟢 [**business_requirement_sale**: Migration to 19.0](https://github.com/OCA/business-requirement/pull/418) <sub>OCA/business-requirement · 19.0 · MIG · Dec 15</sub>
 - 🟢 [**business_requirement_deliverable**: total currency, lists, form and portal](https://github.com/OCA/business-requirement/pull/417) <sub>OCA/business-requirement · 18.0 · FIX · Dec 15</sub>
 - 🟣 [**bc3_importer**: Migration to 18.0](https://github.com/OCA/vertical-construction/pull/47) <sub>OCA/vertical-construction · 18.0 · MIG · Dec 2</sub>
 - 🟣 [**business_requirement_rice**: Migration to 19.0](https://github.com/OCA/business-requirement/pull/414) <sub>OCA/business-requirement · 19.0 · MIG · Nov 16</sub>
 - 🟣 [**business_requirement_crm**: Migration to 19.0](https://github.com/OCA/business-requirement/pull/413) <sub>OCA/business-requirement · 19.0 · MIG · Nov 16</sub>
-- 🟢 [**business_requirement_deliverable**: Migration to 19.0](https://github.com/OCA/business-requirement/pull/412) <sub>OCA/business-requirement · 19.0 · MIG · Nov 13</sub>
 
 <sub>🟣 merged · 🟢 open · ⚪ closed</sub>
 <!-- pulls:end -->

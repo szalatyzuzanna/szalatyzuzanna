@@ -1,5 +1,13 @@
 [
  {
+  "title": "[18.0][FIX] barcode_stock: drop a write Odoo refuses instead of retrying it",
+  "url": "https://github.com/OCA/barcode-interface/pull/46",
+  "repo": "OCA/barcode-interface",
+  "created": "2026-12-28",
+  "state": "open",
+  "merged": false
+ },
+ {
   "title": "[19.0][MIG] business_requirement_sale: Migration to 19.0",
   "url": "https://github.com/OCA/business-requirement/pull/418",
   "repo": "OCA/business-requirement",
